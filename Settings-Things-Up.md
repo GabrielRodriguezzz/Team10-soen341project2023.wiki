@@ -13,7 +13,7 @@
 * cd main
 * cd client
 * npx create-react-app | (Creates the main project files)
-* npm start | Get a local server running. Don't forget to refresh your page if things don't update.
+* **npm start** | Get a local server running. Don't forget to refresh your page if things don't update.
 * npm i axios | API to our own server
 
 All of the front end app lives in client/app.js. You can write HTML-like code for the front-end
@@ -34,7 +34,7 @@ This uses a NodeJs Express Server with MySQL
 * npm install express body-parser mysql
 * npm install nodemon
 * node index.js | This runs the server on your localhost. Go to browser: http://localhost:3001/
-* npm run devStart
+* **npm run devStart**
 
 **In MySQL Workbench**
 
