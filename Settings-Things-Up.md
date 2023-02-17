@@ -28,6 +28,7 @@ cd main
 cd server
 npm init |(Press enter a bunch. This creates the files for the database). Json files store data.
 npm install express body-parser mysql
+npm install nodemon
 
 
 
