@@ -1,4 +1,4 @@
-## To get the started using Node.js, React and MySQL you need to do a couple of things:
+## https://www.youtube.com/watch?v=T8mqZZ0r-RA
 1. Install VSCode
 2. Install Node.js https://nodejs.org/en/
 
@@ -27,6 +27,7 @@ In terminal:
 cd main
 cd server
 npm init |(Press enter a bunch. This creates the files for the database). Json files store data.
+npm install express body-parser mysql
 
 
 
