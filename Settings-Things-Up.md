@@ -26,7 +26,7 @@ You can change look of the elements in app.css
 This uses a NodeJs Express Server with MySQL
 
 * Ctrl-Shift-P / Git: Clone / Get the most recent code
-* Ctrl-Shift-P / new Terminal
+* Ctrl-Shift-P / new Terminal (get a second terminal running)
 * In terminal:
 * cd main
 * cd server
