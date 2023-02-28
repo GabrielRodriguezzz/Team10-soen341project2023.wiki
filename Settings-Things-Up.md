@@ -14,6 +14,9 @@
 * cd client
 * npx create-react-app | (Creates the main project files)
 * **npm start** | Get a local server running. Don't forget to refresh your page if things don't update.
+
+ > If you get a React error, write:
+npm install react-scripts --save
 * npm i axios | API to our own server
 
 All of the front end app lives in client/app.js. You can write HTML-like code for the front-end
